@@ -1,0 +1,22 @@
+# .NET build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+
+# Playwright output and browser downloads
+playwright-report/
+test-results/
+**/TestResults/
+ms-playwright/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+
+# OS/editor files
+.DS_Store
+.vscode/
